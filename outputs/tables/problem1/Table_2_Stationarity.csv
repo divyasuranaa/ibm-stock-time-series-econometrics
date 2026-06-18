@@ -1,0 +1,4 @@
+Test,Statistic,p_value,Reject_H0
+ADF — log price (H0: unit root),-2.161,0.2252,0
+ADF — log returns (H0: unit root),-63.3811,0.001,1
+KPSS — log returns (H0: stationary),0.0886,0.1,0

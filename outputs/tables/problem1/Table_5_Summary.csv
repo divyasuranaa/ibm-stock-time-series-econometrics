@@ -1,0 +1,11 @@
+Test,Statistic,p_value,Reject_H0
+"(i)  ADF — log price (H0: unit root)",-2.161,0.2252,No
+"(i)  ADF — returns (H0: unit root)",-63.3811,0.001,Yes
+"(i)  KPSS — returns (H0: stationary)",0.0886,0.1,No
+"(ii) Jarque-Bera (H0: Gaussian)",16454.5553,0.001,Yes
+"(iv) LB on r, lag 5",10.95,0.0524,No
+"(iv) LB on r, lag 10",59.3004,0,Yes
+"(iv) LB on r, lag 20",76.6267,0,Yes
+"(v)  ARCH-LM, lag 1",71.3548,0,Yes
+"(v)  ARCH-LM, lag 5",313.4921,0,Yes
+"(v)  LB on r^2, lag 10",879.774,0,Yes

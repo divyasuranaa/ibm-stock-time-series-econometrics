@@ -1,0 +1,5 @@
+Test,Statistic,p_value,Reject_5pct
+"Directional hit ratio (H0: 50%)",-1.2405,0.2148,No
+"DM test: ARMA vs zero forecast",10.3785,0,Yes
+"Mean return: ARMA minus MA(5,20)",-2.1787,0.0295,Yes
+"Mean return: ARMA minus Buy & Hold",-2.0242,0.0432,Yes
